@@ -1,5 +1,5 @@
 {% set name = "django-oauth-toolkit" %}
-{% set version = "3.4.1" %}
+{% set version = "3.4.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: c4de73c0765eed55a99ea0fa8433b20664dcc1f43930149cff569abed166c5c2
+  sha256: 045682946a954d95ac16f6bf9db8830cb4310d0dc70b808493aa7c9e2f496a37
 
 build:
   noarch: python
